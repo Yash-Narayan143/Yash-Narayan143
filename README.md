@@ -1,5 +1,25 @@
-# 💫 About Me:
-I am currently working on a full-stack website name as MODEMP.<br>I am looking to collaborate with eco-friendly full-stack projects.<br>i am looking for work with a full-supportive team.<br>i am learning further in full-stack development.
+## 💫 About Me:
+
+I'm a Full Stack Developer based in Delhi, India, with 1+ year of professional
+experience building and shipping web applications from concept to production.
+
+Currently working at **MODEMP** as a Full Stack Developer, where I architected
+and launched a 17-page dynamic web application using Next.js, React.js, Node.js,
+and MongoDB — handling everything from UI/UX design and SEO to backend API
+development and database integration.
+
+Previously at **Cyberyaan**, I built frontend modules with third-party OAuth
+authentication (Google, GitHub, Facebook) and collaborated in a team of 8–12
+developers using Git for version control.
+
+I specialise in building responsive, SEO-optimised interfaces with clean
+server-side architecture. Always learning, currently deepening my knowledge
+in deployment infrastructure and scalable system design.
+
+- 🔭 Currently working on: MODEMP web platform (post-launch upgrades)
+- 🌱 Currently learning: Nginx, Ubuntu VPS, PM2 deployment
+- 💬 Ask me about: Next.js, React.js, Node.js, MongoDB, REST APIs
+- 📫 Reach me at: narayanyash3@gmail.com
 
 
 ## 🌐 Socials:
