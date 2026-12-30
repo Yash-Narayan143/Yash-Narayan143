@@ -16,7 +16,7 @@ I specialise in building responsive, SEO-optimised interfaces with clean
 server-side architecture. Always learning, currently deepening my knowledge
 in deployment infrastructure and scalable system design.
 
-- 🔭 Currently working on: MODEMP web platform (post-launch upgrades)
+- 🔭 Currently available
 - 🌱 Currently learning: Nginx, Ubuntu VPS, PM2 deployment
 - 💬 Ask me about: Next.js, React.js, Node.js, MongoDB, REST APIs
 - 📫 Reach me at: narayanyash3@gmail.com
